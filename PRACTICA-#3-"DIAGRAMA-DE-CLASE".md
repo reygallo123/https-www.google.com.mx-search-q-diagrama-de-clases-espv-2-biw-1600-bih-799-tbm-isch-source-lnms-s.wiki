@@ -1,1 +1,1 @@
-![](https://www.google.com.mx/search?q=diagrama+de+clases&espv=2&biw=1600&bih=799&tbm=isch&source=lnms&sa=X&ved=0ahUKEwjcgeqDxJbPAhVLdD4KHZITAR8Q_AUICCgB&dpr=1#imgrc=jPONbMMtecW6dM%3A)Welcome to the https-www.google.com.mx-search-q-diagrama-de-clases-espv-2-biw-1600-bih-799-tbm-isch-source-lnms-s wiki!
+![gallo](http://images4.hiboox.com/images/5012/diapod18f4fa3cc2e849069ccaee5b6b22cd1.png?28)
